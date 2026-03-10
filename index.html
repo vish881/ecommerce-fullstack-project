@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>MyStore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">MyStore</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Cart (<span id="cart-count">0</span>)</a>
+<a href="#">Contact</a>
+<button id="darkMode">Dark</button>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Best Online Store</h2>
+<p>Buy modern products with best price</p>
+<button id="shopBtn">Shop Now</button>
+
+</section>
+
+
+<section class="products">
+
+<h2>Our Products</h2>
+
+<input type="text" id="search" placeholder="Search products...">
+
+<div class="filters">
+<button onclick="filterProducts('all')">All</button>
+<button onclick="filterProducts('shirt')">Shirts</button>
+</div>
+
+
+<div class="product-container">
+
+<div class="product">
+<img src="download.jpeg">
+<h3>T Shirt</h3>
+<p>$50</p>
+<p>⭐⭐⭐⭐☆</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="mok.jpg">
+<h3>T Shirt</h3>
+<p>$80</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="tom.jpg">
+<h3>T Shirt</h3>
+<p>$120</p>
+<p>⭐⭐⭐⭐☆</p>
+<button>Add to Cart</button>
+</div>
+<div class="product">
+<img src="lop.avif">
+<h3>Laptop</h3>
+<p>$8000</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+<div class="product">
+<img src="phone.jpg">
+<h3>Phone</h3>
+<p>$800</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+<div class="product">
+<img src="dam.avif">
+<h3>watch</h3>
+<p>$300</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="shoe.jpg">
+<h3>Shoe</h3>
+<p>$68</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+<div class="product">
+<img src="kurkure.jpg">
+<h3>KurKure</h3>
+<p>$5</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div><div class="product">
+<img src="speite.webp">
+<h3>Sprite</h3>
+<p>$8</p>
+<p>⭐⭐⭐⭐⭐</p>
+<button>Add to Cart</button>
+</div>
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 MyStore</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
